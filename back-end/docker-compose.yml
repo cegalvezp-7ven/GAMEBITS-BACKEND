@@ -1,0 +1,9 @@
+services:
+  gamebits-backend:
+    build: .
+    container_name: gamebits-api
+    ports:
+      - "8080:8080"
+    env_file:
+      - .env
+    restart: unless-stopped
